@@ -76,7 +76,7 @@ a {
 .fondo-portada {
     position: absolute;
     inset: 0;
-    background-image: url("../images/portada.jpg");
+    background-image: url("assets/images/headerBg.png");
     background-size: cover;
     background-position: center;
     opacity: 0.35;
@@ -145,7 +145,6 @@ a {
     border-color: var(--naranja);
 }
 
-/* FORMULARIO DE PORTADA */
 .formulario-portada {
     background: var(--blanco);
     border-radius: 4px;
@@ -197,7 +196,6 @@ a {
     background: #e97825;
 }
 
-/* REDES SOCIALES */
 .redes {
     padding: 20px 0;
     background: var(--blanco);
@@ -237,7 +235,6 @@ a {
     color: var(--naranja);
 }
 
-/* PESTAÑAS */
 .pestanas {
     background: var(--gris-claro);
     padding: 110px 0;
@@ -300,7 +297,6 @@ a {
     box-shadow: 0 8px 20px #ccc;
 }
 
-/* ISO 25000 */
 .seccion-sublista {
     padding: 100px 0;
     background: var(--blanco);
@@ -374,7 +370,6 @@ a {
     color: var(--gris);
 }
 
-/* ISO 33000 */
 .seccion-estandar {
     background: var(--gris-claro);
     padding: 100px 0;
@@ -394,7 +389,6 @@ a {
     box-shadow: 0 10px 25px #ccc;
 }
 
-/* TÍTULOS DE SECCIONES */
 .titulo-seccion {
     text-align: center;
     margin-bottom: 65px;
@@ -412,7 +406,6 @@ a {
     margin-top: 20px;
 }
 
-/* BENEFICIOS */
 .beneficios {
     padding: 100px 0;
     background: var(--blanco);
@@ -442,7 +435,6 @@ a {
     color: var(--gris);
 }
 
-/* APLICACIÓN DE LAS NORMAS */
 .aplicacion {
     padding: 100px 0;
     background: var(--gris-claro);
@@ -520,7 +512,6 @@ a {
     background: #333;
 }
 
-/* OPINIONES */
 .opiniones {
     padding: 100px 0;
     background: var(--blanco);
@@ -568,7 +559,6 @@ a {
     color: var(--gris);
 }
 
-/* CONTACTO */
 .contacto {
     padding: 100px 0;
     background: var(--blanco);
@@ -616,7 +606,18 @@ a {
     margin-top: 35px;
 }
 
-/* RESPONSIVE: ÚNICAMENTE CELULARES */
+footer {
+    background: var(--negro);
+    color: #bbb;
+    text-align: center;
+    padding: 30px 15px;
+    font-size: 13px;
+}
+
+footer p {
+    margin: 5px;
+}
+
 @media (max-width: 480px) {
 
     .contenedor {
